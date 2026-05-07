@@ -1,4 +1,4 @@
-# Init Method 8nq8
+# Init Method 
 
 > __init__ metodi nima vazifa bajaradi? — Flask asosida professional yechim
 
